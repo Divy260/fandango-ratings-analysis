@@ -78,7 +78,7 @@ fandango-ratings-analysis/
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/<your-username>/fandango-ratings-analysis.git
+git clone https://github.com/Divy260/fandango-ratings-analysis.git
 cd fandango-ratings-analysis
 pip install -r requirements.txt
 jupyter notebook 00-Capstone-Project-DM.ipynb
